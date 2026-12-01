@@ -1,0 +1,15 @@
+{
+  "purpose": "Independent post-2010 validation only. Never refit or replace calibration from test observations.",
+  "calibration_window": ["1979-01-01", "2010-12-01"],
+  "calibration_months": 372,
+  "prediction_column": "inflow_volga_km3_calibrated_proxy",
+  "sha256": {
+    "output/caspian_master_monthly_dataset.csv": "d73b3d9b85bea58cf90c27121cab278515f72d5d9d195c62443ac6a06d093af5",
+    "output/caspian_runoff_proxy_calibration.csv": "84b2745057ea545c2ca3caa25dfb0dacb4cc198aebf1c978be3d0e24ddf3afe4",
+    "output/methodology/calibration_metrics_full.csv": "a2e5807f6ea922d1225ba0df6815a8acafddaa996020da4a768ca9815d19b87a",
+    "data/discharge/volga_discharge_monthly.csv": "418629fc5c8f827a1b2b96166fd8d3a2159ec25f15ee2290fa10e26b9ccc22ff",
+    "data/validation/volga_post2010/volga_koronkevich2023.pdf": "def1b3ab8f0fa1e0cd2a48e31d6cbfdb9e4fd226956940219512b73ec8fb7ec7",
+    "data/validation/volga_post2010/volga_shikunov2024.pdf": "48c3228d06a76f24ea7f7801db474126690466bd1610f8ab2ba602f0e4702a10",
+    "data/validation/volga_post2010/volga_safarov2024.pdf": "9eddd092d28ba55bb13154298087ff21d730ed08ebfe99cbef69126eccd4a269"
+  }
+}
